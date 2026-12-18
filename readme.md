@@ -31,6 +31,7 @@ Cold email is permission-less B2B outreach done right: relevant, personalized, c
 - [GMass](https://www.gmass.co/) - Mail merge and cold email campaigns that run directly inside Gmail.
 - [Klenty](https://www.klenty.com/) - Sales engagement platform with cadences across email, calls and LinkedIn.
 - [Outreach](https://www.outreach.io/) - Enterprise sales execution platform with sequences, analytics and forecasting.
+- [FirstSales](https://firstsales.io/) - Cold email platform with unlimited mailboxes, 21-day warm-up and AI drafts that a person reviews before sending.
 
 ### Prospecting & Verification
 
