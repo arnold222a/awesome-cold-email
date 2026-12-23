@@ -21,6 +21,7 @@ Cold email is permission-less B2B outreach done right: relevant, personalized, c
 
 ### Sending Platforms
 
+- [Autotouch AI](https://www.autotouch.ai/) - AI-first sales engagement platform combining Research Tables, 5-provider verified email/mobile enrichment, multichannel sequences (email, LinkedIn, 6-line parallel dialer), Unified Inbox, and 2-way Attio/HubSpot sync.
 - [Smartlead](https://www.smartlead.ai/) - Cold email platform with unlimited sender accounts, inbox rotation and a unified master inbox.
 - [Instantly](https://instantly.ai/) - Sending platform focused on scale, with built-in warmup pool and campaign analytics.
 - [Lemlist](https://www.lemlist.com/) - Outreach platform with image and landing page personalization plus multichannel sequences.
