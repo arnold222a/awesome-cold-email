@@ -38,6 +38,7 @@ Cold email is permission-less B2B outreach done right: relevant, personalized, c
 - [Hunter](https://hunter.io/) - Email finder and verifier with domain search and API.
 - [Snov.io](https://snov.io/) - Prospect search, email finder, verifier and drip campaigns.
 - [Clay](https://www.clay.com/) - Data enrichment workspace that combines dozens of providers with AI research agents.
+- [Leadsets](https://www.leadsets.ai) - B2B contact data API and remote MCP server for AI agents, with people and company search, enrichment and email verification.
 - [ZeroBounce](https://www.zerobounce.net/) - Email validation service with activity data and deliverability toolkit.
 - [MillionVerifier](https://www.millionverifier.com/) - Bulk email verification service with pay-as-you-go pricing.
 
