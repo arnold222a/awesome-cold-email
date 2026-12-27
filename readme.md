@@ -31,6 +31,7 @@ Cold email is permission-less B2B outreach done right: relevant, personalized, c
 - [GMass](https://www.gmass.co/) - Mail merge and cold email campaigns that run directly inside Gmail.
 - [Klenty](https://www.klenty.com/) - Sales engagement platform with cadences across email, calls and LinkedIn.
 - [Outreach](https://www.outreach.io/) - Enterprise sales execution platform with sequences, analytics and forecasting.
+- [LinkedCamp](https://www.linkedcamp.com/) - LinkedIn and email outreach software for B2B lead generation agencies, with campaigns, sequences and a unified inbox.
 
 ### Prospecting & Verification
 
